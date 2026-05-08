@@ -1,0 +1,42 @@
+{
+  "name": "@hameddk/bitbucket-cloud-client",
+  "version": "0.1.0",
+  "description": "Pure REST API client for Bitbucket Cloud. Pull requests, tags, workspaces, repositories — with pagination and rate-limit handling. Caller supplies the access token. Zero deps. Node 18+.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "bitbucket",
+    "bitbucket-cloud",
+    "atlassian",
+    "rest-api",
+    "client"
+  ],
+  "author": "Hamed Sattari <h@sattari.dk>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hameddk/bitbucket-cloud-client.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hameddk/bitbucket-cloud-client/issues"
+  },
+  "homepage": "https://github.com/hameddk/bitbucket-cloud-client#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
